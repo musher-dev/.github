@@ -36,10 +36,13 @@ fix(api): reject an empty stack name
 docs(readme): link the security policy
 ```
 
-## Review
+## Review and merge
 
-A code owner reviews every pull request. Agents may open pull requests; people
-merge them.
+Whoever opens a pull request merges it, person or agent: turn on auto-merge
+with `gh pr merge --auto --squash` and it merges once the required checks pass.
+A pull request that touches a path in the repository's `.github/CODEOWNERS`
+also waits for a code owner's review. Never push to `main` and never bypass a
+check. If `main` goes red, revert the squash commit first; anyone may.
 
 ## Conduct and security
 
