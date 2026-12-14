@@ -1,40 +1,16 @@
-# CODEOWNERS: the ownership half of the selective code-owner review gate
+# CODEOWNERS: which paths wait for a code owner's review.
 #
-# Docs: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
-# The standard is musher-dev/platform ADR 0134, checked by engineering-conventions
-# COMM-09 (no `*` catch-all) and COMM-10 (every anchored path exists). The other
-# half is the organization ruleset's `require_code_owner_review`
-# (musher-dev/infra-github#57).
+# A pull request that touches no path below merges on green checks alone
+# (`Validate / Required` and `Validate Pull Request / Title`), by whoever opened
+# it. One that touches a listed path also waits for @musher-dev/engineering.
 #
-# How review works here:
+# Owned, and why: the organization's common critical paths, which hold the gate
+# itself, never the content.
+#   /.github/   workflows and this file
+#   /.config/   what the checks run and the commit rules they apply
 #
-#   A pull request that touches NO path listed below merges on green CI alone:
-#   the required checks are the gate. A pull request that touches a listed path
-#   also needs its owner's approval. GitHub waives that on the owner's own pull
-#   requests.
-#
-# What is owned, and why:
-#   /.github/   the gate itself: this file
-#   /.repo/     this repository's identity declaration
-#   /profile/   the organization's public profile page on github.com
-#
-# Everything else is unowned on purpose, the default community health files and
-# docs included. Listing a path is a commitment to review every change to it,
-# so keep the list short.
-#
-# Syntax rules that bite:
-#   - NEVER add a `*` catch-all (COMM-09). It makes every pull request
-#     codeowned and brings back blanket review of the whole repository.
-#   - LAST matching pattern wins: order from broad to specific.
-#   - ALL owners for a pattern go on ONE line.
-#   - Owners need EXPLICIT write access to this repo, or the entry is silently
-#     ignored and the path becomes unowned. @musher-dev/engineering owns this
-#     repository (musher-dev/infra-github data/managed-repositories.yaml).
-#     GitHub lists ignored lines at
-#     `gh api repos/musher-dev/.github/codeowners/errors`.
-#   - A root-anchored path must exist (COMM-10): after a rename, the old line
-#     protects nothing.
+# Never add a `*` catch-all (COMM-09), and every root-anchored path must exist
+# (COMM-10). The common paths are desired state in musher-dev/.github-private.
 
 /.github/   @musher-dev/engineering
-/.repo/     @musher-dev/engineering
-/profile/   @musher-dev/engineering
+/.config/   @musher-dev/engineering

@@ -1,0 +1,8 @@
+# What the engineering-conventions checks need (EC-0001). Identity lives in
+# musher-dev/.github-private as desired state (decision 0050).
+profile = "documentation"
+waivers = []
+
+# No product directory: GitHub fixes where every file here lives.
+[layout]
+product = ""

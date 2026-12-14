@@ -1,0 +1,16 @@
+# The CLIs this repository's checks run, one place per pin (TOOL-04). The
+# workflows in .github/workflows/ install them through jdx/mise-action, whose
+# `version:` equals min_version, and replay .config/mise/mise.lock.
+min_version = "2026.9.12"
+
+[settings]
+lockfile = true
+
+[tools]
+"github:musher-dev/engineering-conventions" = "0.10.0"
+"github:crate-ci/committed" = "1.1.11"
+"aqua:rhysd/actionlint" = "1.7.12"
+"aqua:mikefarah/yq" = "4.53.6"
+# engineering-conventions runs conftest and jq from these pins.
+"aqua:open-policy-agent/conftest" = "0.70.1"
+"aqua:jqlang/jq" = "1.8.2"
