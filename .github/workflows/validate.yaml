@@ -39,7 +39,7 @@ jobs:
         uses: jdx/mise-action@b44d12e7d0d8ee7461bb893e1b1993500433185b  # v5.2.7
         with:
           version: 2026.9.12
-          install_args: github:musher-dev/engineering-conventions aqua:jqlang/jq
+          install_args: github:musher-dev/engineering-conventions aqua:open-policy-agent/conftest aqua:jqlang/jq
 
       - name: Check the repository against the pinned conventions
         env:

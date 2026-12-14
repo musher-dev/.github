@@ -92,6 +92,45 @@ url = "https://github.com/mikefarah/yq/releases/download/v4.53.6/yq_windows_amd6
 url_api = "https://api.github.com/repos/mikefarah/yq/releases/assets/522027974"
 provenance = "cosign"
 
+[[tools."aqua:open-policy-agent/conftest"]]
+version = "0.70.1"
+backend = "aqua:open-policy-agent/conftest"
+
+[tools."aqua:open-policy-agent/conftest"."platforms.linux-arm64"]
+checksum = "sha256:8eb914755cb1b3c610d557019d5f373d5528b366ba706961d1a23f2ec55eab57"
+url = "https://github.com/open-policy-agent/conftest/releases/download/v0.70.1/conftest_0.70.1_Linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/open-policy-agent/conftest/releases/assets/575168381"
+
+[tools."aqua:open-policy-agent/conftest"."platforms.linux-arm64-musl"]
+checksum = "sha256:8eb914755cb1b3c610d557019d5f373d5528b366ba706961d1a23f2ec55eab57"
+url = "https://github.com/open-policy-agent/conftest/releases/download/v0.70.1/conftest_0.70.1_Linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/open-policy-agent/conftest/releases/assets/575168381"
+
+[tools."aqua:open-policy-agent/conftest"."platforms.linux-x64"]
+checksum = "sha256:613d124b8f6c1f3cee890491f7ab19114cca5a2102ca47cb2e6c35b4c23f9c8a"
+url = "https://github.com/open-policy-agent/conftest/releases/download/v0.70.1/conftest_0.70.1_Linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/open-policy-agent/conftest/releases/assets/575168385"
+
+[tools."aqua:open-policy-agent/conftest"."platforms.linux-x64-musl"]
+checksum = "sha256:613d124b8f6c1f3cee890491f7ab19114cca5a2102ca47cb2e6c35b4c23f9c8a"
+url = "https://github.com/open-policy-agent/conftest/releases/download/v0.70.1/conftest_0.70.1_Linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/open-policy-agent/conftest/releases/assets/575168385"
+
+[tools."aqua:open-policy-agent/conftest"."platforms.macos-arm64"]
+checksum = "sha256:b8eae5ce6c7c3a768a9b9c6c12b0c01f8fc065a99267c94646d309c479b218dd"
+url = "https://github.com/open-policy-agent/conftest/releases/download/v0.70.1/conftest_0.70.1_Darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/open-policy-agent/conftest/releases/assets/575168334"
+
+[tools."aqua:open-policy-agent/conftest"."platforms.macos-x64"]
+checksum = "sha256:ccfe6dfb526a8d200d91d1a9f234f07d814f56f93a1ae8f47a5cb30f567dc97f"
+url = "https://github.com/open-policy-agent/conftest/releases/download/v0.70.1/conftest_0.70.1_Darwin_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/open-policy-agent/conftest/releases/assets/575168333"
+
+[tools."aqua:open-policy-agent/conftest"."platforms.windows-x64"]
+checksum = "sha256:f88f02c67975dc0b77dd64b782a07dc1833eb4071170a65b5336fcb0e0dcfb1d"
+url = "https://github.com/open-policy-agent/conftest/releases/download/v0.70.1/conftest_0.70.1_Windows_x86_64.zip"
+url_api = "https://api.github.com/repos/open-policy-agent/conftest/releases/assets/575168383"
+
 [[tools."aqua:rhysd/actionlint"]]
 version = "1.7.12"
 backend = "aqua:rhysd/actionlint"

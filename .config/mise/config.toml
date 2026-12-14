@@ -11,5 +11,6 @@ lockfile = true
 "github:crate-ci/committed" = "1.1.11"
 "aqua:rhysd/actionlint" = "1.7.12"
 "aqua:mikefarah/yq" = "4.53.6"
-# engineering-conventions runs jq from this pin.
+# engineering-conventions runs conftest and jq from these pins.
+"aqua:open-policy-agent/conftest" = "0.70.1"
 "aqua:jqlang/jq" = "1.8.2"
